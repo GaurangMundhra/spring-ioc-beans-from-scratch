@@ -13,4 +13,11 @@
           class="com.example.springbootproject.service.UserService">
         <property name="userConfig" ref="userConfigBean"/>
     </bean>
+
+    <bean id="OrderServiceBean"
+          class="com.example.springbootproject.service.OrderService" factory-method="createInstance">
+        <constructor-arg ref="userServiceBean"/>
+        <constructor-arg ref="userConfigBean"/>
+    </bean>
+
 </beans>
